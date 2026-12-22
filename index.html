@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>foodWay</title>
+  <!-- styleshhet link -->
+  <link rel="stylesheet" href="style.css" />
+  <!-- tailwind link -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!-- fontawesom link -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- google font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Cinzel:wght@400..900&family=Dancing+Script:wght@400..700&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montenegrin+Gothic+One&family=Nunito:ital,wght@0,200..1000;1,200..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet" />
+</head>
+
+<body>
+  <!-- main container -->
+  <main class="container">
+    <!-- navbar -->
+    <nav class="navbar">
+      <!-- logo -->
+      <div class="logo">
+        <i id="logoIcon" class="fa-solid fa-utensils"></i>
+        <h1 class="logoName font-bold">FoodWay</h1>
+      </div>
+      <!-- navlinks -->
+      <div class="navLinks">
+        <!-- links-->
+        <ul class="navLink">
+          <li class="links"><a class="link" href="">Home</a></li>
+          <li class="links"><a class="link" href="">Menu</a></li>
+          <li class="links"><a class="link" href="">Categories</a></li>
+          <li class="links"><a class="link" href="">Contact</a></li>
+        </ul>
+        <!-- icons -->
+        <ul class="navIcon">
+          <li class="cartIcon"><i class="fa-solid fa-cart-shopping"></i><span class="message">05</span></li>
+          <li class="signIn">Sign In</li>
+        </ul>
+      </div>
+    </nav>
+    <!-- hero section -->
+    <section class="banner">
+      <!-- hero text -->
+      <div class="bannerText">
+        <h1 class="bannerHead">Spicy <span class="highlight">Delicious</span> Chicken Wings </h1>
+        <p class="bannerPara">The food palace is an neghborhood restaurent serving global cuisine driven by the faire
+        </p>
+        <!-- hero buttons -->
+        <div class="btn">
+          <button class="orderBtn">Order Now</button>
+
+          <div class="order">
+            <i id="arrow" class="fa-solid fa-circle-chevron-right"></i>
+            <button class="recipesBtn">View Recipes</button>
+          </div>
+        </div>
+      </div>
+      <div>
+        <img src="./images/hero.jpg" alt="food image">
+
+
+      </div>
+    </section>
+    
+    <!-- food card -->
+    <section class="recipes">
+      <h1 class="recipesHeading font-bold">Recipes</h1>
+      <div class="cardContainer">
+        <div class="card">
+          <div class="cardImg">
+            <img class="img" src="images/chickenBiriyani.jpg" alt="chicken biriyani">
+          </div>
+          <div class="cardText">
+            <h2 class="recipeName font-bold" >Biriyani</h2>
+           <div class="foodCate">
+              <p>Categories</p>
+              <ul>
+                <li>Chicken Biriyani</li>
+                <li>Beef Biriyani</li>
+                <li>Vegitable Biriyani</li>
+              </ul>
+           </div>
+         <div class="priceDetails">
+             <p class="price">220rs</p>
+             <button class="cardBtn">Order</button>
+         </div>
+          </div>
+        </div>
+        <!-- card2 -->
+         <div class="card">
+          <div class="cardImg">
+            <img src="images/fishcurry.jpg" alt="chicken biriyani">
+          </div>
+          <div class="cardText">
+            <h2 class="recipeName font-bold">Curry</h2>
+           <div class="foodCate">
+              <p>Categories</p>
+              <ul>
+                <li>Fish Curry</li>
+                <li>Beef Curry</li>
+                <li>Vegitable curry</li>
+              </ul>
+           </div>
+         <div class="priceDetails">
+             <p class="price">120rs</p>
+             <button class="cardBtn">Order</button>
+         </div>
+          </div>
+        </div>
+        <!-- card 3 -->
+         <div class="card">
+          <div class="cardImg">
+            <img src="images/chickenBiriyani.jpg" alt="chicken biriyani">
+          </div>
+          <div class="cardText">
+            <h2 class="recipeName font-bold">Salads</h2>
+           <div class="foodCate">
+              <p>Categories</p>
+              <ul>
+                <li>Chicken Salads</li>
+                <li>Beef Salads</li>
+                <li>Vegitable Salads</li>
+              </ul>
+           </div>
+         <div class="priceDetails">
+             <p class="price">100rs</p>
+             <button class="cardBtn">Order</button>
+         </div>
+          </div>
+        </div>
+      </div>
+    </section>
+     <!-- hero service number -->
+       
+   
+    <footer class=" bg-orange-400" >
+      <div class="contactAddress" >
+        <h1 class="font-bold">Contact Us</h1>
+        <p class="numbe">8656342729</p>
+        <p class="email">information@gmail.com</p>
+       <section class="socialIcons">
+      <i id="instaIcon" class="fa-brands fa-instagram"></i>
+      <i id="facebookIcon" class="fa-brands fa-facebook"></i>
+      <i id="twitterIcon" class="fa-brands fa-x-twitter"></i>
+    </section>
+     <div class="serviceFeed">
+          <figure class="feed"><var class="number">1250+</var>
+            <figcaption>Food</figcaption>
+          </figure>
+          <figure class="feed"><var class="number">1500+</var>
+            <figcaption>Delivary</figcaption>
+          </figure>
+          <figure class="feed"><var class="number">2500+</var>
+            <figcaption>Customer</figcaption>
+          </figure>
+       </div>
+    </div>
+    </footer>
+  </main>
+</body>
+
+</html>
