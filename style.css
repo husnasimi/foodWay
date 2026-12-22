@@ -42,6 +42,9 @@ gap:5px;
   font-size: 25px;
   color: orange;
 }
+#check{
+  display: none;
+}
 .icons{
   font-size: 20px;
   cursor: pointer;
@@ -257,6 +260,9 @@ margin-bottom: 60px;
 @media(max-width:768px){
    .icons{
     display: flex;
+    top: 80px;
+    right:70px;
+    color:orange;
   }
   #cancelIcon{
     display: none;
