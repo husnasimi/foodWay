@@ -23,7 +23,7 @@
 
 <body>
   <!-- main container -->
-  <main class="container">
+  <main class="container   bg-white">
     <!-- navbar -->
     <nav class="navbar">
       <!-- logo -->
@@ -71,8 +71,19 @@
             <button class="recipesBtn">View Recipes</button>
           </div>
         </div>
+         <div class="serviceFeed">
+          <figure class="feed"><var class="number">1250+</var>
+            <figcaption>Food</figcaption>
+          </figure>
+          <figure class="feed"><var class="number">1500+</var>
+            <figcaption>Delivary</figcaption>
+          </figure>
+          <figure class="feed"><var class="number">2500+</var>
+            <figcaption>Customer</figcaption>
+          </figure>
+       </div>
       </div>
-      <div>
+      <div class="imgContainer">
         <img src="./images/hero.jpg" alt="food image">
 
 
@@ -90,8 +101,8 @@
           <div class="cardText">
             <h2 class="recipeName font-bold" >Biriyani</h2>
            <div class="foodCate">
-              <p>Categories</p>
-              <ul>
+              <p class="CategyHead">Categories :</p>
+              <ul class="cardList list-disc pl-6">
                 <li>Chicken Biriyani</li>
                 <li>Beef Biriyani</li>
                 <li>Vegitable Biriyani</li>
@@ -111,8 +122,8 @@
           <div class="cardText">
             <h2 class="recipeName font-bold">Curry</h2>
            <div class="foodCate">
-              <p>Categories</p>
-              <ul>
+              <p  class="CategyHead">Categories :</p>
+              <ul  class="cardList list-disc pl-6">
                 <li>Fish Curry</li>
                 <li>Beef Curry</li>
                 <li>Vegitable curry</li>
@@ -127,13 +138,13 @@
         <!-- card 3 -->
          <div class="card">
           <div class="cardImg">
-            <img src="images/chickenBiriyani.jpg" alt="chicken biriyani">
+            <img src="images/salads.jpg" alt="chicken biriyani">
           </div>
           <div class="cardText">
             <h2 class="recipeName font-bold">Salads</h2>
            <div class="foodCate">
-              <p>Categories</p>
-              <ul>
+              <p  class="CategyHead">Categories :</p>
+              <ul  class="cardList list-disc pl-6">
                 <li>Chicken Salads</li>
                 <li>Beef Salads</li>
                 <li>Vegitable Salads</li>
@@ -147,12 +158,12 @@
         </div>
       </div>
     </section>
-     <!-- hero service number -->
-       
-   
-    <footer class=" bg-orange-400" >
+     <!-- about us -->
+
+      <!-- footer -->
+    <footer class="bg-orange-400 shadow-lg" >
       <div class="contactAddress" >
-        <h1 class="font-bold">Contact Us</h1>
+        <h1 class="contactHeading font-bold ">Contact Us</h1>
         <p class="numbe">8656342729</p>
         <p class="email">information@gmail.com</p>
        <section class="socialIcons">
@@ -160,17 +171,12 @@
       <i id="facebookIcon" class="fa-brands fa-facebook"></i>
       <i id="twitterIcon" class="fa-brands fa-x-twitter"></i>
     </section>
-     <div class="serviceFeed">
-          <figure class="feed"><var class="number">1250+</var>
-            <figcaption>Food</figcaption>
-          </figure>
-          <figure class="feed"><var class="number">1500+</var>
-            <figcaption>Delivary</figcaption>
-          </figure>
-          <figure class="feed"><var class="number">2500+</var>
-            <figcaption>Customer</figcaption>
-          </figure>
-       </div>
+    </div>
+    <div>
+      <h2 class="jointHead">Joint Us</h2>
+      <div><input type="email" placeholder="Enter your email" class="jointInput border bg-white">
+      <button class="sentBtn">sent</button></div>
+
     </div>
     </footer>
   </main>

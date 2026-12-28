@@ -1,147 +1,176 @@
-*{
+* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
   font-family: "Google Sans", sans-serif;
 }
-body{
-  background:linear-gradient(rgba(255,255,255,0.5),rgba(255,255,255,0.3)),url("./images/background.jpg");
+
+body {
+  background:
+    linear-gradient(rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.3)),
+    url("./images/background.jpg");
   background-repeat: no-repeat;
   background-size: cover;
-  /* min-height: 100%; */
   display: flex;
   justify-content: center;
   align-items: center;
 }
-.container{
-  margin-top: 50px;
-  padding: 10px 5%;
-  /* height:90vh; */
-  width: 90vw;
-  background-color: white;
 
+.container {
+  margin-top: 50px;
+  margin-bottom: 50px;
+  padding: 10px 5%;
+  width: 90vw;
 }
+
 /* navbar */
-.navbar{
+.navbar {
   margin-top: 20px;
   display: flex;
   justify-content: space-between;
   align-items: center;
 }
-.logo{
-display: flex;
-justify-content: center;
-align-items: center;
-gap:5px;
+
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
 }
-#logoIcon{
+
+#logoIcon {
   color: orange;
   font-size: 20px;
 }
-.logoName{
+
+.logoName {
   font-size: 25px;
   color: orange;
 }
-#check{
+
+#check {
   display: none;
 }
-.icons{
+
+.icons {
   font-size: 20px;
   cursor: pointer;
   position: absolute;
   right: 1%;
   display: none;
 }
-.navLinks{
+
+.navLinks {
   display: flex;
   justify-content: space-between;
-  gap:200px;
+  gap: 200px;
 }
-.navLink{
+
+.navLink {
   display: flex;
   justify-content: space-between;
-  gap:20px
+  gap: 30px;
 }
-.links{
- list-style: none;
+
+.links {
+  list-style: none;
 }
-.link{
-text-decoration: none;
-color: black;
-font-size: 14px;
-font-weight: 600;
+
+.link {
+  text-decoration: none;
+  text-transform: uppercase;
+  color: black;
+  font-size: 14px;
+  font-weight: 600;
 }
-.link:hover{
+
+.link:hover {
   color: orange;
 }
-.navbar ul li:first-child a{
+
+.navbar ul li:first-child a {
   color: orange;
 }
-.navIcon{
+
+.navIcon {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap:30px
+  gap: 30px;
 }
-.cartIcon,.signIn{
+
+.cartIcon,
+.signIn {
   list-style-type: none;
   cursor: pointer;
 }
-.cartIcon{
+
+.cartIcon {
   /* color:orange; */
   font-size: 22px;
-
 }
-.message{
+
+.message {
   color: white;
   padding: 5px;
   background-color: orange;
   font-size: 10px;
   border-radius: 50%;
   position: relative;
-  top:-18px;
+  top: -18px;
   right: 12px;
 }
-.signIn{
+
+.signIn {
   background-color: orange;
   padding: 6px 20px;
   font-size: 14px;
   border-radius: 5px;
 }
+
 /* banner section */
-.banner{
-  margin-top: 20px;
+.banner {
+  margin-top: 40px;
   display: flex;
   justify-content: center;
   align-items: center;
   gap: 60px;
 }
-.bannerHead{
+
+.bannerText {
+  flex: 1;
+}
+
+.bannerHead {
   font-size: 60px;
   font-weight: 700;
   letter-spacing: 2;
   word-spacing: 10px;
   line-height: 1.2;
 }
-.highlight{
+
+.highlight {
   color: orange;
 }
-.bannerPara{
+
+.bannerPara {
   margin: 15px 0px;
   color: rgb(109, 109, 109);
   font-weight: 600;
-letter-spacing: 0.5px;
-word-spacing: 1px;
+  letter-spacing: 0.5px;
+  word-spacing: 1px;
   line-height: 1.6rem;
 }
-.btn{
+
+.btn {
   margin-bottom: 10px;
   display: flex;
   justify-content: flex-start;
   align-items: center;
   gap: 10px;
 }
-.orderBtn{
+
+.orderBtn {
   background-color: orange;
   border: none;
   padding: 10px 30px;
@@ -152,137 +181,260 @@ word-spacing: 1px;
   cursor: pointer;
   /* font-size: 16px; */
 }
-.order{
+
+.order {
   display: flex;
   justify-content: center;
   align-items: center;
 }
-.recipes{
+
+.recipes {
   margin-bottom: 40px;
 }
-.recipesBtn{
- border: none;
- font-weight: 600;
- cursor: pointer;
- background-color: white;
- font-size: 16px;
+
+.recipesBtn {
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  background-color: white;
+  font-size: 16px;
 }
-#arrow{
+
+#arrow {
   color: orange;
   font-size: 20px;
   margin-right: 10px;
 }
-.cardContainer{
+
+.serviceFeed {
+  margin-top: 40px;
+  display: flex;
+  justify-content: flex-start;
+  align-self: center;
+  gap: 40px;
+  font-size: 14px;
+  margin-bottom: 60px;
+}
+
+.imgContainer {
+  flex: 1;
+}
+
+/* recipes */
+.cardContainer {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap:60px
+  gap: 60px;
 }
-.recipesHeading{
+
+.recipesHeading {
+  text-transform: uppercase;
   text-align: center;
-  margin-bottom: 40px;
+  margin-bottom: 50px;
   font-size: 40px;
-  
 }
-.card{
+
+.card {
   display: flex;
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  width:200px;
-  height: 400px;
+  width: 250px;
+  height: 450px;
   background-color: rgb(194, 158, 90);
   border-radius: 25px;
 }
-.cardImg{
-  width:150px;
-  height:150px;
+
+.cardImg {
+  width: 150px;
+  height: 150px;
   margin-bottom: 30px;
 }
-img{
+
+img {
   width: 100%;
   border-radius: 10px;
 }
-.recipeName{
+
+.recipeName {
   margin-bottom: 20px;
+  text-decoration: underline;
+  font-weight: 600;
+  font-size: 18px;
+  text-transform: uppercase;
 }
-.priceDetails{
+
+.CategyHead {
+  margin-bottom: 10px;
+}
+
+.cardList {
+  padding-left: 20px;
+}
+
+.priceDetails {
+  margin-top: 30px;
+  margin-bottom: 20px;
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 20px;
+  gap: 40px;
 }
-.price{
-  font-weight:600 ;
+
+.price {
+  font-weight: 600;
 }
-.cardBtn{
-  margin-top: 10px;
-   background-color: orange;
-  border: none;
-  padding: 10px 10px;
-  border-radius: 25px;
-  margin-right: 20px;
+
+.cardBtn {
+  background-color: orange;
+  padding: 5px 15px;
+  border-radius: 10px;
   color: white;
+  font-size: 14px;
   font-weight: 600;
   cursor: pointer;
 }
 
-
-
-
-footer{
-  padding: 10px;
+footer {
+  margin-top: 60px;
+  padding: 30px;
   display: flex;
-  justify-content:space-between;
+  justify-content: space-between;
   align-items: center;
 }
-.serviceFeed{
-  margin-top: 20px;
-  display: flex;
-justify-content:flex-start;
-align-self: center;
-gap: 40px;
-font-size: 14px;
-margin-bottom: 60px;
+
+.contactHeading {
+  font-size: 20px;
+  margin-bottom: 10px;
 }
-.number{
+
+.number {
   font-weight: 700;
 }
+
 /* social icons*/
-.socialIcons{
+.socialIcons {
   color: black;
 }
-#instaIcon,#facebookIcon,#twitterIcon{
+
+#instaIcon,
+#facebookIcon,
+#twitterIcon {
   margin-right: 10px;
-} 
+  margin-top: 20px;
+}
+
+.jointHead {
+  margin-bottom: 10px;
+  font-size: 20px;
+  font-weight: 600;
+  /* text-transform: uppercase; */
+}
+
+.jointInput {
+  padding: 2px 10px;
+}
+
+.sentBtn {
+  background-color: orange;
+  padding: 2px 10px;
+  border: solid 1px black;
+}
 
 /* responsive */
-@media(max-width:768px){
-   .icons{
+@media (max-width: 768px), (max-width: 480px) {
+  #logoIcon {
+    font-size: 30px;
+  }
+
+  .logoName {
+    font-size: 30px;
+  }
+
+  .icons {
     display: flex;
     top: 80px;
-    right:70px;
-    color:orange;
+    right: 70px;
+    color: orange;
   }
-  #cancelIcon{
+
+  #cancelIcon {
     display: none;
   }
-  #check:checked~.icons #menuIcon{
+
+  #check:checked ~ .icons #menuIcon {
     display: none;
   }
-  #check:checked~.icons #cancelIcon{
+
+  #check:checked ~ .icons #cancelIcon {
     display: flex;
   }
-  .navLinks{
+
+  .navLinks {
     display: none;
   }
-  #check:checked~.navLinks{
+
+  #check:checked ~ .navLinks {
     display: block;
-  position: absolute;
-  top: 9%;
-  left: 0;
-  width: 100%;
-  height: fit-content;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 40vw;
+    height: 100vh;
+    background-color: rgb(228, 208, 171);
+    /* height: fit-content; */
+  }
+
+  .navLink,
+  .navIcon {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .links {
+    text-align: center;
+    backdrop-filter: blur(5px);
+  }
+
+  .link {
+    color: rgb(60, 47, 21);
+  }
+
+  .banner {
+    margin-top: 40px;
+    margin-bottom: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+  }
+
+  .bannerHead {
+    font-size: 60px;
+  }
+
+  .btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+  }
+
+  .imgContainer {
+    margin: 0;
+    width: 350px;
+  }
+
+  .cardContainer {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .card {
+    width: 250px;
+    height: 417px;
   }
   
 }
